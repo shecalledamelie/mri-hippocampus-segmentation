@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pt
+.DS_Store
+.Rhistory
+data/*
+!data/README.md

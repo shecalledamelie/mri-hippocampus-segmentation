@@ -1,0 +1,376 @@
+{
+ "args": {
+  "data_dir": "data/Task04_Hippocampus",
+  "n_train": 10,
+  "n_test": 40,
+  "iters": 1500,
+  "batch": 4,
+  "patch": 24,
+  "base": 8,
+  "lr": 0.002,
+  "seed": 0,
+  "out": "results_n10"
+ },
+ "per_case": [
+  {
+   "case": "hippocampus_001.nii.gz",
+   "dice_prior": 0.7294662039336812,
+   "dice_unet": 0.8757560048386457,
+   "iou_prior": 0.5741415192518883,
+   "iou_unet": 0.7789732554571811,
+   "volerr_prior": 0.05257801899592944,
+   "volerr_unet": -0.036974219810040704
+  },
+  {
+   "case": "hippocampus_011.nii.gz",
+   "dice_prior": 0.8014218775249613,
+   "dice_unet": 0.896794027228961,
+   "iou_prior": 0.6686438393106804,
+   "iou_unet": 0.8128980891724711,
+   "volerr_prior": -0.2092013888888889,
+   "volerr_unet": -0.0234375
+  },
+  {
+   "case": "hippocampus_034.nii.gz",
+   "dice_prior": 0.8147395908895767,
+   "dice_unet": 0.8546473302573259,
+   "iou_prior": 0.6873929008575584,
+   "iou_unet": 0.7461870503604426,
+   "volerr_prior": 0.04237037037037037,
+   "volerr_unet": -0.20207407407407407
+  },
+  {
+   "case": "hippocampus_042.nii.gz",
+   "dice_prior": 0.7718802936197461,
+   "dice_unet": 0.8272063885449165,
+   "iou_prior": 0.6285057471272908,
+   "iou_unet": 0.7053298896461485,
+   "volerr_prior": -0.1585651156745516,
+   "volerr_unet": -0.11203535222251104
+  },
+  {
+   "case": "hippocampus_057.nii.gz",
+   "dice_prior": 0.8063733979913295,
+   "dice_unet": 0.8973894126180251,
+   "iou_prior": 0.6755658734774359,
+   "iou_unet": 0.8138770141406976,
+   "volerr_prior": 0.08222142084385142,
+   "volerr_unet": -0.010818608005769925
+  },
+  {
+   "case": "hippocampus_067.nii.gz",
+   "dice_prior": 0.608149405773161,
+   "dice_unet": 0.869408369408605,
+   "iou_prior": 0.43693583801064423,
+   "iou_unet": 0.7689853222725942,
+   "volerr_prior": 0.09533973674848809,
+   "volerr_unet": -0.02774813233724653
+  },
+  {
+   "case": "hippocampus_105.nii.gz",
+   "dice_prior": 0.7658650634606449,
+   "dice_unet": 0.8950669605019579,
+   "iou_prior": 0.6205683355896602,
+   "iou_unet": 0.8100644369444306,
+   "volerr_prior": -0.10506329113924051,
+   "volerr_unet": -0.1332278481012658
+  },
+  {
+   "case": "hippocampus_108.nii.gz",
+   "dice_prior": 0.7877649584118758,
+   "dice_unet": 0.8984222193246858,
+   "iou_prior": 0.6498450641884687,
+   "iou_unet": 0.8155776515155881,
+   "volerr_prior": -0.1081218274111675,
+   "volerr_unet": -0.053553299492385784
+  },
+  {
+   "case": "hippocampus_114.nii.gz",
+   "dice_prior": 0.6239501490116175,
+   "dice_unet": 0.6256684491985283,
+   "iou_prior": 0.4534357156931415,
+   "iou_unet": 0.4552529182893508,
+   "volerr_prior": -0.007019438444924406,
+   "volerr_unet": -0.48542116630669546
+  },
+  {
+   "case": "hippocampus_123.nii.gz",
+   "dice_prior": 0.8031152647978145,
+   "dice_unet": 0.8422718480748334,
+   "iou_prior": 0.671004685060721,
+   "iou_unet": 0.7275212636703295,
+   "volerr_prior": -0.011768349334159182,
+   "volerr_unet": -0.2387736141220192
+  },
+  {
+   "case": "hippocampus_126.nii.gz",
+   "dice_prior": 0.7369348209046728,
+   "dice_unet": 0.8329083800784755,
+   "iou_prior": 0.583449558345924,
+   "iou_unet": 0.7136615205368084,
+   "volerr_prior": 0.1659777424483307,
+   "volerr_unet": -0.12941176470588237
+  },
+  {
+   "case": "hippocampus_127.nii.gz",
+   "dice_prior": 0.7674385157489322,
+   "dice_unet": 0.8724568542165393,
+   "iou_prior": 0.6226371061852447,
+   "iou_unet": 0.7737680438034501,
+   "volerr_prior": -0.14537209922646038,
+   "volerr_unet": -0.09895972259269138
+  },
+  {
+   "case": "hippocampus_154.nii.gz",
+   "dice_prior": 0.7256503327287875,
+   "dice_unet": 0.9279825789392938,
+   "iou_prior": 0.5694279610738917,
+   "iou_unet": 0.8656413232737503,
+   "volerr_prior": 0.030089038992938286,
+   "volerr_unet": -0.026097635861221984
+  },
+  {
+   "case": "hippocampus_160.nii.gz",
+   "dice_prior": 0.5077468732508722,
+   "dice_unet": 0.856393644917698,
+   "iou_prior": 0.3402551913951957,
+   "iou_unet": 0.7488535203675509,
+   "volerr_prior": -0.2972027972027972,
+   "volerr_unet": 0.060712015257469804
+  },
+  {
+   "case": "hippocampus_165.nii.gz",
+   "dice_prior": 0.7933147632315816,
+   "dice_unet": 0.9178792440208766,
+   "iou_prior": 0.6574330563260774,
+   "iou_unet": 0.8482225656882589,
+   "volerr_prior": -0.21865696328150844,
+   "volerr_unet": -0.02216341382732385
+  },
+  {
+   "case": "hippocampus_166.nii.gz",
+   "dice_prior": 0.8107918710584955,
+   "dice_unet": 0.8806904721613121,
+   "iou_prior": 0.6817913965831415,
+   "iou_unet": 0.7868158451775421,
+   "volerr_prior": -0.11430459200528577,
+   "volerr_unet": -0.04790221341261976
+  },
+  {
+   "case": "hippocampus_174.nii.gz",
+   "dice_prior": 0.816775244299923,
+   "dice_unet": 0.8547799271098195,
+   "iou_prior": 0.6902959394363609,
+   "iou_unet": 0.7463892288867897,
+   "volerr_prior": -0.13326577147200405,
+   "volerr_unet": -0.19255130478844693
+  },
+  {
+   "case": "hippocampus_194.nii.gz",
+   "dice_prior": 0.7188638018941754,
+   "dice_unet": 0.8821478382149893,
+   "iou_prior": 0.5611142694725381,
+   "iou_unet": 0.7891453524647875,
+   "volerr_prior": -0.1022805805114029,
+   "volerr_unet": -0.01796821008984105
+  },
+  {
+   "case": "hippocampus_195.nii.gz",
+   "dice_prior": 0.6783182192915443,
+   "dice_unet": 0.8886417350203133,
+   "iou_prior": 0.5132235528954261,
+   "iou_unet": 0.7995996997753325,
+   "volerr_prior": -0.3433488118000546,
+   "volerr_unet": -0.03523627424201038
+  },
+  {
+   "case": "hippocampus_203.nii.gz",
+   "dice_prior": 0.8008738027225661,
+   "dice_unet": 0.874400426363698,
+   "iou_prior": 0.6678811659202133,
+   "iou_unet": 0.7768308080815125,
+   "volerr_prior": 0.10505836575875487,
+   "volerr_unet": -0.008843296781039971
+  },
+  {
+   "case": "hippocampus_210.nii.gz",
+   "dice_prior": 0.8474140700291561,
+   "dice_unet": 0.8873359468213954,
+   "iou_prior": 0.7352285395771035,
+   "iou_unet": 0.7974877450986596,
+   "volerr_prior": 0.07879799666110184,
+   "volerr_unet": -0.04106844741235392
+  },
+  {
+   "case": "hippocampus_212.nii.gz",
+   "dice_prior": 0.824832410376239,
+   "dice_unet": 0.8875739644971998,
+   "iou_prior": 0.70188492063566,
+   "iou_unet": 0.7978723404260439,
+   "volerr_prior": -0.08431044109436069,
+   "volerr_unet": -0.018425460636515914
+  },
+  {
+   "case": "hippocampus_216.nii.gz",
+   "dice_prior": 0.7779381112718007,
+   "dice_unet": 0.8533546325880936,
+   "iou_prior": 0.6365783258996679,
+   "iou_unet": 0.7442184452500857,
+   "volerr_prior": -0.18797210923881463,
+   "volerr_unet": -0.1812899477048228
+  },
+  {
+   "case": "hippocampus_222.nii.gz",
+   "dice_prior": 0.657801418440323,
+   "dice_unet": 0.6015113350135982,
+   "iou_prior": 0.490092470278758,
+   "iou_unet": 0.430115273777269,
+   "volerr_prior": 0.10134128166915052,
+   "volerr_unet": -0.5208643815201193
+  },
+  {
+   "case": "hippocampus_245.nii.gz",
+   "dice_prior": 0.5776997366116803,
+   "dice_unet": 0.805406235601589,
+   "iou_prior": 0.4061728395073947,
+   "iou_unet": 0.6742093083063146,
+   "volerr_prior": 0.05533834586466165,
+   "volerr_unet": -0.04180451127819549
+  },
+  {
+   "case": "hippocampus_250.nii.gz",
+   "dice_prior": 0.7426492876633182,
+   "dice_unet": 0.8794281175538056,
+   "iou_prior": 0.590646094504362,
+   "iou_unet": 0.7848029486822092,
+   "volerr_prior": -0.07694549693966773,
+   "volerr_unet": -0.16525794229087729
+  },
+  {
+   "case": "hippocampus_261.nii.gz",
+   "dice_prior": 0.712000000000384,
+   "dice_unet": 0.8247558722620417,
+   "iou_prior": 0.5527950310568265,
+   "iou_unet": 0.701774084887263,
+   "volerr_prior": -0.15770081061164334,
+   "volerr_unet": -0.13854089904200442
+  },
+  {
+   "case": "hippocampus_265.nii.gz",
+   "dice_prior": 0.7996613039800176,
+   "dice_unet": 0.87500000000021,
+   "iou_prior": 0.6661963882627929,
+   "iou_unet": 0.7777777777784415,
+   "volerr_prior": -0.10067545834673529,
+   "volerr_unet": -0.08555805725313606
+  },
+  {
+   "case": "hippocampus_299.nii.gz",
+   "dice_prior": 0.7843008994279896,
+   "dice_unet": 0.8491105463788927,
+   "iou_prior": 0.6451439332804811,
+   "iou_unet": 0.737786364891698,
+   "volerr_prior": -0.09025608994378513,
+   "volerr_unet": -0.033728919425359154
+  },
+  {
+   "case": "hippocampus_308.nii.gz",
+   "dice_prior": 0.7589997251995617,
+   "dice_unet": 0.8302005012533988,
+   "iou_prior": 0.6116031886633932,
+   "iou_unet": 0.7096946973762461,
+   "volerr_prior": -0.008210180623973728,
+   "volerr_unet": -0.25287356321839083
+  },
+  {
+   "case": "hippocampus_314.nii.gz",
+   "dice_prior": 0.8300472543590841,
+   "dice_unet": 0.8432525951559805,
+   "iou_prior": 0.7094707520899458,
+   "iou_unet": 0.7289859407725726,
+   "volerr_prior": 0.08528712198436969,
+   "volerr_unet": -0.036017669045191984
+  },
+  {
+   "case": "hippocampus_335.nii.gz",
+   "dice_prior": 0.6942709262900334,
+   "dice_unet": 0.8492753623191527,
+   "iou_prior": 0.5317113176612036,
+   "iou_unet": 0.7380352644845698,
+   "volerr_prior": 0.21287519747235387,
+   "volerr_unet": -0.0924170616113744
+  },
+  {
+   "case": "hippocampus_343.nii.gz",
+   "dice_prior": 0.7233082706772118,
+   "dice_unet": 0.8605318538361191,
+   "iou_prior": 0.5665488810377899,
+   "iou_unet": 0.7552048354608623,
+   "volerr_prior": 0.03208556149732621,
+   "volerr_unet": -0.003437738731856379
+  },
+  {
+   "case": "hippocampus_349.nii.gz",
+   "dice_prior": 0.7671081677708479,
+   "dice_unet": 0.8390782708058673,
+   "iou_prior": 0.6222023276645114,
+   "iou_unet": 0.7227690288723007,
+   "volerr_prior": 0.09884169884169884,
+   "volerr_unet": 0.027413127413127413
+  },
+  {
+   "case": "hippocampus_351.nii.gz",
+   "dice_prior": 0.7238904350377561,
+   "dice_unet": 0.7530695770808654,
+   "iou_prior": 0.5672635445372652,
+   "iou_unet": 0.6039387308543547,
+   "volerr_prior": -0.1667561761546724,
+   "volerr_unet": -0.22851772287862512
+  },
+  {
+   "case": "hippocampus_359.nii.gz",
+   "dice_prior": 0.7644333570923656,
+   "dice_unet": 0.8682024169186778,
+   "iou_prior": 0.6186905105289336,
+   "iou_unet": 0.7671004337678775,
+   "volerr_prior": 0.13059984813971146,
+   "volerr_unet": 0.010630220197418374
+  },
+  {
+   "case": "hippocampus_361.nii.gz",
+   "dice_prior": 0.7698163163995204,
+   "dice_unet": 0.8531720078485069,
+   "iou_prior": 0.6257734732321072,
+   "iou_unet": 0.7439406900492046,
+   "volerr_prior": -0.0537842190016103,
+   "volerr_unet": -0.030273752012882446
+  },
+  {
+   "case": "hippocampus_363.nii.gz",
+   "dice_prior": 0.7819939402686741,
+   "dice_unet": 0.8657957244657575,
+   "iou_prior": 0.6420279554616394,
+   "iou_unet": 0.7633507853409336,
+   "volerr_prior": -0.023103251568739304,
+   "volerr_unet": -0.07872219053051911
+  },
+  {
+   "case": "hippocampus_367.nii.gz",
+   "dice_prior": 0.7655129011960157,
+   "dice_unet": 0.8670687575393641,
+   "iou_prior": 0.6201060358898448,
+   "iou_unet": 0.7653321976154912,
+   "volerr_prior": -0.08600337268128162,
+   "volerr_unet": -0.002890869669959046
+  },
+  {
+   "case": "hippocampus_389.nii.gz",
+   "dice_prior": 0.8170578749331355,
+   "dice_unet": 0.8735714285716544,
+   "iou_prior": 0.6906997879439846,
+   "iou_unet": 0.7755231452131404,
+   "volerr_prior": -0.10620970478452664,
+   "volerr_unet": -0.0997624703087886
+  }
+ ]
+}

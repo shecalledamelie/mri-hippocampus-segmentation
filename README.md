@@ -1,4 +1,4 @@
-# mri-hippocampus-segmentation
+#RDFIA M2 course project
 
 3D segmentation of the hippocampus on real brain MRI, using the Medical Segmentation Decathlon
 (Task04, Hippocampus). A small 3D U-Net in PyTorch is trained on 3D patches with 3D
